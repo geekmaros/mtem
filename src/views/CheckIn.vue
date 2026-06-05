@@ -202,7 +202,7 @@ function setError(msg) {
     <footer class="page-footer">
       <p>Football · Banter · Networking</p>
       <p>Ummah FC · 2026</p>
-      <a href="/qr" class="qr-link" title="Show QR code">
+      <router-link to="/qr" class="qr-link" title="Show QR code">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
           <rect x="1" y="1" width="5" height="5" rx="0.5" stroke="currentColor" stroke-width="1.2"/>
           <rect x="8" y="1" width="5" height="5" rx="0.5" stroke="currentColor" stroke-width="1.2"/>
@@ -213,7 +213,7 @@ function setError(msg) {
           <path d="M8 8.5h1.5v1.5H8zM10.5 8.5H12V10h-1.5zM8 11h1.5v2H8zM10.5 10.5H12V12h-1.5z" fill="currentColor"/>
         </svg>
         Show QR code
-      </a>
+      </router-link>
     </footer>
 
   </div>

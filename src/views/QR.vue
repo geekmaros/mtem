@@ -22,12 +22,12 @@ function print() {
   <div class="qr-page">
 
     <div class="no-print top-nav">
-      <a href="/" class="back-link">
+      <router-link to="/" class="back-link">
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         Check-in form
-      </a>
+      </router-link>
       <button @click="print" class="btn-print">
         <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
           <rect x="3" y="1" width="9" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/>
