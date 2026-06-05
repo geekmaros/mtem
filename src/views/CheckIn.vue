@@ -202,6 +202,18 @@ function setError(msg) {
     <footer class="page-footer">
       <p>Football · Banter · Networking</p>
       <p>Ummah FC · 2026</p>
+      <a href="/qr" class="qr-link" title="Show QR code">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="5" height="5" rx="0.5" stroke="currentColor" stroke-width="1.2"/>
+          <rect x="8" y="1" width="5" height="5" rx="0.5" stroke="currentColor" stroke-width="1.2"/>
+          <rect x="1" y="8" width="5" height="5" rx="0.5" stroke="currentColor" stroke-width="1.2"/>
+          <rect x="2.5" y="2.5" width="2" height="2" fill="currentColor"/>
+          <rect x="9.5" y="2.5" width="2" height="2" fill="currentColor"/>
+          <rect x="2.5" y="9.5" width="2" height="2" fill="currentColor"/>
+          <path d="M8 8.5h1.5v1.5H8zM10.5 8.5H12V10h-1.5zM8 11h1.5v2H8zM10.5 10.5H12V12h-1.5z" fill="currentColor"/>
+        </svg>
+        Show QR code
+      </a>
     </footer>
 
   </div>
@@ -574,6 +586,26 @@ select option {
   font-size: 12px;
   line-height: 1.8;
   letter-spacing: 0.02em;
+}
+
+.qr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  color: var(--dim);
+  text-decoration: none;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.qr-link:hover {
+  color: var(--muted);
+  border-color: var(--border-mid);
 }
 
 /* ── Transitions ── */

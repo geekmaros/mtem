@@ -207,6 +207,7 @@ onUnmounted(() => {
                 <path d="M3.5 10.5L2 9.5l1.5-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </button>
+            <a href="/qr" target="_blank" class="btn-signout" title="Show QR code">QR Code</a>
             <button @click="signOut" class="btn-signout">Sign Out</button>
           </div>
         </header>
